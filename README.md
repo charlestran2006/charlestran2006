@@ -5,11 +5,11 @@
 
 - 💻 Interested in Software Engineering and AI
 
-- 📫 Reach me at: **cmt423@drexel.edu**
-
 - 🚀 Building projects in Python, TypeScript and Flutter
 
 - ☁️ Exploring cloud technologies with AWS and Docker
+
+- 📫 Reach me at: **cmt423@drexel.edu**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

@@ -1,4 +1,16 @@
 <h1 align="center">Hi 👋, I'm Charles</h1>
+<h3 align="center">🎓 Computer Science student at Drexel University</h3>
+
+- 🎓 Computer Science student at Drexel University
+
+- 💻 Interested in Software Engineering and AI
+
+- 📫 Reach me at: **cmt423@drexel.edu**
+
+- 🚀 Building projects in Python, TypeScript and Flutter
+
+- ☁️ Exploring cloud technologies with AWS and Docker
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/charlesmtran" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="charlesmtran" height="30" width="40" /></a>
